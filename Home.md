@@ -1,5 +1,5 @@
 # Welcome to Titanium
 
-This wiki contains documentation about methods and properties, if you would rather read a guide, [click here](https://docs.google.com/document/d/1vdjSS67DjMufDfkeVYbLgwRm4cZdPhDOpqLKjAoBC10/edit?usp=sharing)
+**The documentation for Titanium is a work in progress and may change drastically before completion.**
 
-Check the sidebar for the documentation you are looking for.
+The current documentation can be found on Google Docs [here](https://docs.google.com/document/d/1vdjSS67DjMufDfkeVYbLgwRm4cZdPhDOpqLKjAoBC10/edit?usp=sharing)
